@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="description" content="A homework chat that runs in your browser. Demo with a made-up student.">
+  <title>Mochi local test</title>
+  <script type="module" crossorigin src="./assets/index-DML-lqtt.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-DcpHSCJW.css">
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Mochi, on this computer</h1>
+    </header>
+
+    <div id="setup" class="setup">
+      <p>Demo with a made-up student. Nothing you type leaves this page.</p>
+      <div class="getting"><progress id="progress" max="1" value="0" hidden aria-label="Downloading"></progress><span id="status" role="status"></span><button type="button" id="load" hidden></button></div>
+    </div>
+
+    <div class="columns">
+      <section class="chat" aria-label="Chat with Mochi">
+        <div id="log" class="log" role="log" aria-live="polite" tabindex="0"></div>
+        <div id="examples" class="examples"></div>
+        <form id="form">
+          <input id="message" autocomplete="off" placeholder="Message Mochi" aria-label="Message Mochi">
+          <button class="primary">Send</button>
+        </form>
+      </section>
+      <section aria-label="Sample assignments">
+        <ul id="tasks"></ul>
+      </section>
+    </div>
+
+    <section id="week" aria-label="Week plan" hidden></section>
+
+    <section class="tests" aria-label="Accuracy test">
+      <div class="testbar">
+        <label>Use the large AI <span>less</span><input id="care" type="range" min="0" max="100"><span>more</span></label>
+        <button type="button" id="run" disabled>Test 98 messages</button>
+      </div>
+      <div id="report"></div>
+    </section>
+  </main>
+</body>
+</html>
